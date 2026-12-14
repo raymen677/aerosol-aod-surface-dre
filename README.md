@@ -1,6 +1,6 @@
 Code and data for Figures 1–3 and S1–S15.
 
-Download all three ZIP files from [Releases](https://github.com/raymen677/cmip7-aerosol-aod-surface-dre/releases/tag/v1.0.0) and extract them into the repository root, merging the `data/` folders. Skip this step if the NetCDF files are already present.
+Download all three ZIP files from [Releases](https://github.com/raymen677/aerosol-aod-surface-dre/releases/tag/v1.0.0) and extract them into the repository root, merging the `data/` folders. Skip this step if the NetCDF files are already present.
 
 From the repository root, run these commands with Python 3.13.
 
