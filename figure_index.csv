@@ -1,0 +1,19 @@
+figure,group,script,output,description
+1,mian,codes/mian/fig1_aod.py,figures/main/fig1_aod,"Global AOD trajectories, period summaries and component heatmaps"
+2,mian,codes/mian/fig2_surface_dre.py,figures/main/fig2_surface_dre,Surface SW and LW DRE component heatmaps for near and long terms
+3,mian,codes/mian/fig3_regional_bar.py,figures/main/fig3_regional_bar,Global AOD and surface SW/LW responses to four independent regional experiments
+S1,supplementary,codes/supplementary/figs1_evaluation.py,figures/supplementary/figs1_evaluation,Eleven evaluation scatter plots and normalized Taylor diagram
+S2,supplementary,codes/supplementary/figs2_aeronet_spatial.py,figures/supplementary/figs2_aeronet_spatial,AERONET land and MAN spatial comparisons
+S3,supplementary,codes/supplementary/figs3_modis_spatial.py,figures/supplementary/figs3_modis_spatial,MODIS spatial comparison
+S4,supplementary,codes/supplementary/figs4_ceres_spatial.py,figures/supplementary/figs4_ceres_spatial,CERES surface LW and SW spatial comparisons
+S5,supplementary,codes/supplementary/figs5_merra2_spatial.py,figures/supplementary/figs5_merra2_spatial,MERRA-2 total and component AOD spatial comparisons
+S6,supplementary,codes/supplementary/figs6_global_total_2050.py,figures/supplementary/figs6_global_total_2050,"Global Total AOD, surface SW and LW maps for 2050"
+S7,supplementary,codes/supplementary/figs7_global_total_2100.py,figures/supplementary/figs7_global_total_2100,"Global Total AOD, surface SW and LW maps for 2100"
+S8,supplementary,codes/supplementary/figs8_east_asia_2050.py,figures/supplementary/figs8_east_asia_2050,"East Asia AOD, surface SW and LW maps for 2050"
+S9,supplementary,codes/supplementary/figs9_east_asia_2100.py,figures/supplementary/figs9_east_asia_2100,"East Asia AOD, surface SW and LW maps for 2100"
+S10,supplementary,codes/supplementary/figs10_europe_2050.py,figures/supplementary/figs10_europe_2050,"Europe AOD, surface SW and LW maps for 2050"
+S11,supplementary,codes/supplementary/figs11_europe_2100.py,figures/supplementary/figs11_europe_2100,"Europe AOD, surface SW and LW maps for 2100"
+S12,supplementary,codes/supplementary/figs12_north_america_2050.py,figures/supplementary/figs12_north_america_2050,"North America AOD, surface SW and LW maps for 2050"
+S13,supplementary,codes/supplementary/figs13_north_america_2100.py,figures/supplementary/figs13_north_america_2100,"North America AOD, surface SW and LW maps for 2100"
+S14,supplementary,codes/supplementary/figs14_other_regions_2050.py,figures/supplementary/figs14_other_regions_2050,"Other Regions AOD, surface SW and LW maps for 2050"
+S15,supplementary,codes/supplementary/figs15_other_regions_2100.py,figures/supplementary/figs15_other_regions_2100,"Other Regions AOD, surface SW and LW maps for 2100"

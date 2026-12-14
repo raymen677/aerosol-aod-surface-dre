@@ -1,0 +1,2 @@
+dataset,weighting,minimum_valid_months,minimum_monthly_spatial_coverage,N,R,NMB_pct,RMSE
+MODIS AOD,grid-cell area,6,0.5,2236,0.72780138,-32.553094,0.099363175

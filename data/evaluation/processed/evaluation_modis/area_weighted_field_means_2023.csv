@@ -1,0 +1,2 @@
+year,target_grid,target_grid_dimensions,weighting,N,minimum_valid_months,minimum_monthly_spatial_coverage,MODIS_AOD_550_mean,model_AOD_550_mean,model_minus_MODIS_mean,retained_area_fraction_of_globe
+2023,GEOS-Chem native global 4 x 5 degree grid,46 latitude x 72 longitude,cos(latitude),2236,6,0.5,0.18380838,0.12397306,-0.059835314,0.85707768

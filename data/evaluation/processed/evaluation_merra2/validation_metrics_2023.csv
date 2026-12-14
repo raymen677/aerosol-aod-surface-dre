@@ -1,0 +1,7 @@
+dataset,weighting,N,R,NMB_pct,RMSE
+Total AOD,grid-cell area,3312,0.89722825,-14.140347,0.050808002
+Dust,grid-cell area,3312,0.9606699,-23.841292,0.016563548
+Sea salt,grid-cell area,3312,0.92333427,-3.1795565,0.011341522
+Organic carbon,grid-cell area,3312,0.84726287,-19.948249,0.027353789
+Black carbon,grid-cell area,3312,0.88757444,-76.851467,0.0062244005
+Sulfate,grid-cell area,3312,0.88340866,-45.404284,0.023804144

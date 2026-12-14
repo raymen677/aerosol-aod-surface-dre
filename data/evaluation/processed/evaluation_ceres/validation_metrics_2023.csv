@@ -1,0 +1,3 @@
+dataset,weighting,N,R,NMB_pct,RMSE,area_weighted_observation_mean,area_weighted_model_mean,area_weighted_bias_mean,matched_area_fraction_of_target_domain
+All-sky LW surface,grid-cell area,3312,0.99520474,-3.1786223,12.859613,348.74243,337.65722,-11.085205,1
+All-sky SW surface,grid-cell area,3312,0.97499382,10.152674,23.06091,186.8328,205.80132,18.968525,1
